@@ -1,0 +1,5 @@
+{
+  "name": "TeleStats",
+  "description": "A dashboard to view real-time statistics and analytics for public Telegram channels.",
+  "requestFramePermissions": []
+}
